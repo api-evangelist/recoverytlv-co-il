@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Recovery TLV is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://recoverytlv.co.il
+Recovery TLV is a private physiotherapy clinic in Tel Aviv offering one‑on‑one rehabilitation services without referral. The clinic provides personalized treatment plans for injuries, post‑surgery recovery, and sports‑related conditions, with online appointment scheduling and detailed clinical information available via a public read‑only API.
+
+**Areas:** Health · Physiotherapy · Rehabilitation · Tel Aviv · API
+
+## Recovery TLV on APIs.io
+
+Everything profiled for Recovery TLV is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/recoverytlv-co-il/](https://apis.io/providers/recoverytlv-co-il/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Recovery TLV Static Clinical Data API](https://apis.io/apis/recoverytlv-co-il/recovery-tlv-static-clinical-data-api/) — Read‑only public API exposing static clinical data, rehab resources and appointment availability.
+- [Recovery TLV Static Clinical Data API API](https://apis.io/apis/recoverytlv-co-il/recovery-tlv-static-clinical-data-api-api/) — Machine-readable static API specification for Recovery TLV (Private 1:1 Physiotherapy Clinic, Tel Aviv).
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AiManifestResponse](https://apis.io/schemas/recoverytlv-co-il/recoverytlv-co-il-ai-manifest-response/)
+- [AuthKeyResponse](https://apis.io/schemas/recoverytlv-co-il/recoverytlv-co-il-auth-key-response/)
+- [ClinicPriceResponse](https://apis.io/schemas/recoverytlv-co-il/recoverytlv-co-il-clinic-price-response/)
+- [KupahReimbursementDatasetResponse](https://apis.io/schemas/recoverytlv-co-il/recoverytlv-co-il-kupah-reimbursement-dataset-response/)
+- [LlmChunkIndexResponse](https://apis.io/schemas/recoverytlv-co-il/recoverytlv-co-il-llm-chunk-index-response/)
+- [SemanticGraphResponse](https://apis.io/schemas/recoverytlv-co-il/recoverytlv-co-il-semantic-graph-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Recoverytlv Co Il Context](https://apis.io/jsonld/recoverytlv-co-il/recoverytlv-co-il-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Recovery TLV Openapi Overlay](https://apis.io/overlays/recoverytlv-co-il/recoverytlv-co-il-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Recovery TLV API Rules](https://apis.io/rules/recoverytlv-co-il/recoverytlv-co-il-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Recovery TLV Domain Security](https://apis.io/security/recoverytlv-co-il/recoverytlv-co-il-domain-security/)
+- [Recovery TLV Vulnerability Disclosure](https://apis.io/security/recoverytlv-co-il/recoverytlv-co-il-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Recovery TLV Plans Pricing](https://apis.io/plans/recoverytlv-co-il/recoverytlv-co-il-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://recoverytlv.co.il)
+- [Documentation](https://recoverytlv.co.il/developers/)
+- [Getting started](https://recoverytlv.co.il/booking/)
+- [API reference](https://recoverytlv.co.il/openapi.json)
+- [Pricing](https://recoverytlv.co.il/pricing/)
+- [Blog](https://recoverytlv.co.il/blog/)
+- [Security](https://recoverytlv.co.il/privacy/)
+- [Trust centre](https://recoverytlv.co.il/trust/)
+- [Terms of service](https://recoverytlv.co.il/terms/)
+- [Privacy policy](https://recoverytlv.co.il/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 53.9** — developing · rubric 0.30.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 60.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 47.2 |
+
+**Agent readiness 42.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 28.1** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/recoverytlv-co-il/](https://apis.io/providers/recoverytlv-co-il/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Recovery TLV: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/recoverytlv-co-il/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
